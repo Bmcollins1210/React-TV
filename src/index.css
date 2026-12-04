@@ -20,7 +20,25 @@ body {
 header {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+header nav {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+header nav a {
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+header nav a:hover,
+header nav a.selected {
+  background: #333;
 }
 
 button {
